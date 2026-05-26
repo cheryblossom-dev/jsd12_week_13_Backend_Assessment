@@ -1,25 +1,27 @@
 ###
 GET http://localhost:5000/products
+###
+GET http://localhost:5000/products/1779770544408
 
 ###
 POST http://localhost:5000/products
 Content-Type: application/json
 
 {
-    "id":1,
-    "name":"phone",
+    "id":10,
+    "name":"laptop",
     "price":1000,
     "quantity":2
 }
 ###
-PUT http://localhost:5000/products/1779769968962
+PUT http://localhost:5000/products/1779784207537
 Content-Type: application/json
 
 {
-    "id":0,
+    "id":20,
     "name":"phone",
     "price":1000,
     "quantity":2
 }
 ###
-DELETE http://localhost:5000/products/0
+DELETE http://localhost:5000/products/1779784207537

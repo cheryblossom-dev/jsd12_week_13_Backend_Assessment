@@ -9,7 +9,7 @@ router.get("/", async (req, res) => {
 });
 router.post("/", async (req, res) => {
   try {
-    const { name, price, quantity } = req.body;
+    const { id, name, price, quantity } = req.body;
 
     const newProduct = await Product.create({
       id: String(Date.now()),

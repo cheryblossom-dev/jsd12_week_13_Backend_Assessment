@@ -4,7 +4,6 @@ import { connect } from "mongoose";
 import { connectDB } from "./config/db.js";
 
 const app = express();
-
 app.use(express.json());
 
 app.use("/products", productRoutes);
